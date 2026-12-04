@@ -1,5 +1,9 @@
 # Squirrow
 
+[![CI](https://github.com/thymeed/Squirrow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/thymeed/Squirrow/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.1.0-informational)](CHANGELOG.md)
+
 A local-first memory manager for your AI chats. Save facts, decisions, preferences, snippets and file notes per project, then copy the ones you pick into ChatGPT, Claude or any other assistant. No account, no backend. Your data stays in your browser's IndexedDB.
 
 ![Squirrow showing a demo project with three entries ticked and the copy panel open, in front of pixel-art scenery](public/og.png)
