@@ -23,7 +23,7 @@ Current status and the plan for the next change are kept in `CLAUDE.local.md`, w
 ## Rules for working here
 
 - Keep core logic in `src/core` with no React imports. `store.ts` is the only exception, as the hook between storage and the UI. Parse untrusted input only in `parseSnapshot`.
-- Work flows through GitHub: open an Issue, fix on a branch, open a PR. Run `npm run format:check`, `npm test` and `npm run build` before opening it. The owner does final acceptance before a release.
+- Work flows through GitHub: open an Issue, fix on a branch, open a PR. Run `npm run format:check`, `npm test` and `npm run build` before opening it. I do final acceptance before a release.
 
 ## Deployment and service worker
 
